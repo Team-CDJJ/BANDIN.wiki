@@ -1,2 +1,1 @@
-  
-- 개발 제대로 시작한 뒤에 코드리뷰나 이슈 발생 시.
+[22.12.09 회의록](https://github.com/Team-CDJJ/BANDIN.wiki.git)
