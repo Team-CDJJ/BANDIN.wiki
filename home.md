@@ -1,4 +1,4 @@
-
+## BANDIN Teamproject
 * 1.Git 사용법
 * 2.Git Commit Message Convention
 * 3.Android Coding Convention
