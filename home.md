@@ -1,8 +1,6 @@
 ## BANDIN Teamproject
-* 1.Git 사용법
-* 2.Git Commit Message Convention
-* 3.Android Coding Convention
-* 4.회의록
+회의록
+- 회의록
   * 📃 [2022.12.09 회의]
   ### 컨벤션 정하기
 
