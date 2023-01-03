@@ -4,3 +4,5 @@
 [22.12.21 회의록](https://www.notion.so/12-21-f33ccacd6cd1461eb99653701c2ad888)
 
 [22.12.26 회의록](https://www.notion.so/12-26-b030cac3f5eb4fbb93bd1b7c6bf7c6b5)
+
+[
