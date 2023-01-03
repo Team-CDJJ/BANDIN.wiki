@@ -5,4 +5,4 @@
 
 [22.12.26 회의록](https://www.notion.so/12-26-b030cac3f5eb4fbb93bd1b7c6bf7c6b5)
 
-[
+[22.12.29 회의록](https://www.notion.so/12-29-8ee7498d998f49bfa71003116ebac932)
